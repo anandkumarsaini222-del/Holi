@@ -1,0 +1,232 @@
+Create a fully self-contained HTML file for a Raksha Bandhan festival celebration webpage.
+All HTML, CSS, and JavaScript must be inside a single file (except for rakhi.gif and rakhi.mp3 which will be local files).
+The page must be mobile-friendly, responsive, visually appealing, and use premium festive animations in a dark neon theme.
+The entire experience must be displayed in one fixed full-screen view without any vertical scrolling.
+
+Assets I have:
+
+rakhi.gif – an animated Rakhi image.
+
+rakhi.mp3 – a Raksha Bandhan background music file.
+
+
+
+---
+
+1. Initial Landing Screen (Before Reveal)
+
+Large text: "Special Raksha Bandhan message waiting for you"
+
+Animated colorful gradient (rainbow/neon shifting colors).
+
+Smooth zoom in / zoom out animation running continuously.
+
+Readable simple font style.
+
+Below text: "Click to Reveal" button with neon glow effect.
+
+No music or celebration animation until the button is clicked.
+
+This screen should cover 100% of the viewport height (100vh).
+
+
+
+---
+
+2. On Button Click
+
+Play rakhi.mp3 in a loop.
+
+Trigger music-reactive celebration effect instantly.
+
+Smoothly fade out the landing screen and reveal the main celebration page.
+
+
+
+---
+
+3. Main Celebration Page Layout (Full-Screen)
+
+Dark Neon Theme:
+
+Background: deep violet → navy gradient with glowing neon accents.
+
+Highlight colors: magenta, cyan, gold.
+
+
+Happy Raksha Bandhan Text:
+
+Positioned just above Rakhi.gif with small spacing.
+
+Large festive font.
+
+Disco light effect (rotating multi-bright colors) + smooth blinking light.
+
+Background behind text should have bright dual-color animated gradient glow.
+
+
+Rakhi.gif Image:
+
+Positioned at top center.
+
+Full width responsive (maintain aspect ratio).
+
+Slightly rounded corners (soft curve).
+
+3D-like soft shadow with animated gradient colors (changing smoothly).
+
+Shadow opacity reduced for softer look.
+
+Animated zoom-in/zoom-out pulse effect so it feels alive.
+
+
+Greeting Message Display:
+
+Large readable font:
+"[Name] ki taraf se: [CustomMessage]"
+
+[Name] and [CustomMessage] come from:
+
+URL parameters if available.
+
+Else from user input.
+
+Defaults: Name = "Someone", Message = "aapko Raksha Bandhan ki bahut bahut badhai".
+
+
+Name highlighted with:
+
+Color-changing neon glow.
+
+Smooth blinking light effect.
+
+Gentle zoom animation.
+
+
+Background behind greeting should have different glowing neon color.
+
+
+
+---
+
+4. Continuous Celebration Effects
+
+Music-Reactive Celebration Effect:
+
+Confetti bursts, sparkles, and small fireworks in sync with music beats.
+
+Intensity changes with beat volume.
+
+
+Flower Falling:
+
+Emojis: 🌺 💐 🥀 🌹 🌸 🌼 🌻 🌟 🌈
+
+Reduced density (25% of normal).
+
+Falls above Rakhi.gif (overlapping it).
+
+Slight sway and rotation.
+
+
+Glowing Balloons:
+
+Neon glow style.
+
+Random neon colors for each balloon.
+
+Random sizes for each balloon.
+
+Drifting down while flickering.
+
+
+
+---
+
+5. Name, Message Input & WhatsApp Sharing
+
+Input Fields:
+
+"Enter your name" (dark background, neon border).
+
+"Type your message" (dark background, neon border, multi-line).
+
+
+Special Rakhi Gifts Button:
+
+Styled like a gift hamper with wrapping & glow.
+
+Hand icon (👇) animated to indicate click.
+
+Slight bounce + pulse glow animation.
+
+Opens in new tab.
+
+Affiliate link placeholder clearly marked in code with 🔥🔥 FIRE ICONS 🔥🔥:
+
+<!-- 🔥🔥 PASTE YOUR AMAZON AFFILIATE LINK BELOW 🔥🔥 -->
+<a href="YOUR_AFFILIATE_LINK" target="_blank" class="gift-button">🎁 Special Rakhi Gifts 🎁 👇</a>
+
+Default text: "🎁 Special Rakhi Gifts 🎁"
+
+
+WhatsApp-style Share Button:
+
+WhatsApp green color.
+
+Rounded style.
+
+Includes WhatsApp logo before the text.
+
+Hover glow effect.
+
+
+On click:
+
+Opens WhatsApp with message:
+"[Name] ki taraf se: [CustomMessage]"
+
+Link must include both name and message in the URL like:
+https://example.com/?name=Rahul&msg=Happy%20Raksha%20Bandhan
+
+
+When opened with a URL containing ?name=...&msg=...:
+
+Greeting should automatically display that name and message.
+
+
+
+
+---
+
+6. Design & Theme
+
+Font: Simple Google Sans-Serif.
+
+Buttons: Rounded, neon glow, hover animation.
+
+Smooth continuous animations.
+
+Fully responsive for mobile & desktop.
+
+All content fits in one fixed viewport height — no scrolling.
+
+
+
+---
+
+7. Technical Requirements
+
+All CSS in <style> tags.
+
+All JavaScript in <script> tags.
+
+No external CSS/JS.
+
+Only rakhi.gif and rakhi.mp3 are external/local.
+
+Fixed full-screen layout for both landing and celebration screens.
+
+Name and message persistence via URL parameters.
+
+Clean, well-commented code.
